@@ -152,7 +152,6 @@
             color: var(--os-black);
             text-align: center;
         }
-        .os-items-table thead th.th-left { text-align: left; }
         .os-items-table tbody td {
             border: 1px solid #000;
             padding: 7px 10px;
@@ -476,8 +475,8 @@
         <table class="os-items-table">
             <thead>
                 <tr>
-                    <th class="th-left" style="width:14%;">Item</th>
-                    <th class="th-left">Descritivo</th>
+                    <th style="width:14%;">Item</th>
+                    <th>Descritivo</th>
                 </tr>
             </thead>
             <tbody>
@@ -561,16 +560,6 @@
         </table>
         </div><!-- /os-items-table-wrap -->
 
-
-        <!-- ── Status footer ──────────────────────────────────────────── -->
-        <div style="background:var(--os-cream);padding:10px 16px;text-align:center;font-size:13px;
-                    font-weight:700;text-transform:uppercase;letter-spacing:0.05em;
-                    color:var(--os-dark);border-top:1px solid var(--os-dark);">
-            OS {{ current_version_number|to_roman }} {{ service_order.get_status_display|upper }}
-            {% if service_order.updated_at %}
-            · Atualizado em {{ service_order.updated_at|date:"d/m/Y \à\s H:i" }}
-            {% endif %}
-        </div>
 
         <!-- ── Observações fixas ──────────────────────────────────────── -->
         <div style="padding:14px 16px;border-top:1px solid #c0c0c0;font-size:12px;color:#333;line-height:1.6;">
